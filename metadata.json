@@ -1,0 +1,8 @@
+{
+  "name": "Redis Internals Academy",
+  "description": "An interactive, production-grade learning platform teaching Redis architecture and distributed systems engineering through hands-on C++.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
